@@ -1,5 +1,5 @@
 {
-  "competenciaAtual": "2026-11",
+  "competenciaAtual": "2026-12",
   "arquivos": [
     {
       "competencia": "2026-07",
@@ -30,6 +30,14 @@
       "rotulo": "Novembro/2026",
       "arquivo": "tec1-26-11.json",
       "ativo": true
+    },
+  {
+      "competencia": "2026-12",
+      "rotulo": "Dezembro/2026",
+      "arquivo": "tec1-26-12.json",
+      "ativo": true
     }
   ]
+}
+
 }
